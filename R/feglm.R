@@ -102,7 +102,6 @@ fepois <- function(formula, data,
       fe_tmp <- paste0(fe, collapse = " + ")
       formula_tmp <- as.formula(paste0(
         i, " ~ -1 ",
-        ifelse(!is.null(offset2), " + offset ", ""),
         "| ", fe_tmp
       ))
       fit.tmp <- felm(formula = formula_tmp, data = data, weights = mu)
@@ -113,10 +112,11 @@ fepois <- function(formula, data,
     
     n <- reg$N
     k <- length(varind)
+    mu <- mu * max_vardep
     W1 <- Diagonal(mu, n = n)
     bread <- solve(t(z) %*% W1 %*% z)
     
-    res <- vardep - mu
+    res <- vardep * max_vardep - mu
     
     if (robust) {
       if (is.null(cluster)) {
