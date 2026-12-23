@@ -5,7 +5,7 @@
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/MatthieuStigler/lfe/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/MatthieuStigler/lfe/actions/workflows/R-CMD-check.yaml)
+[![R-CMD-check](https://github.com/r-econometrics/lfe/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/r-econometrics/lfe/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
 The goal of lfe is to speed up the estimation of linear models with
@@ -20,7 +20,7 @@ See Gaure (2013) <doi:10.1016/j.csda.2013.03.024> and Gaure 2014
 You can install the development version of lfe like so:
 
 ``` r
-remotes::install_github("MatthieuStigler/lfe")
+remotes::install_github("r-econometrics/lfe")
 ```
 
 ## Example
